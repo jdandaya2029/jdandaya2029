@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>References</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Jersey+20&display=swap');
+
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.background {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("https://i.ibb.co/nq0F4Jrw/image.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+a {
+  margin-top: 20px;
+  color: #f7566d;
+  -webkit-text-stroke: 2px white;
+  text-shadow: 5px 5px 5px rgba(0,0,0,0.5);
+  text-decoration: none;
+  font-family: "Jersey 20", sans-serif;
+  font-size: 50px;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+a:hover {
+  color: #f7566d;
+  transform: scale(1.09);
+  z-index: 2;
+  position: relative;
+}
+
+h1 {
+  font-family: "Jersey 20", sans-serif;
+  font-size: 100px;
+  color: #f7566d;
+  -webkit-text-stroke: 2px white;
+  text-shadow: 5px 5px 5px rgba(0,0,0,0.5);
+}
+
+.qr img{
+  width: 20%;
+}
+
+.back-home a{
+  display: inline-block;
+}
+
+.back-home img{
+  display: block;
+  width: 10%;
+  margin: 90px 0px 0px 150px;
+  cursor: pointer;
+}
+    </style>
+    <script>
+
+    </script>
+</head>
+<body>
+    <div class="background">
+  
+  <div class="top-menu d-flex justify-content-center gap-5">
+    <a href="LevelsPage.html">Levels</a>
+    <a href="AboutTheDevelopersPage.html">About The Developers</a>
+    <a href="ReferencesPage.html">References</a>
+  </div>
+
+  <h1 class="text-center mt-5">Scan This QR Code!</h1>
+
+  <div class="qr d-flex justify-content-center mt-2">
+    
+    <img src="images/qr.png" alt="QR Code">
+  </div>
+  
+  <div class="back-home mt-1">
+    <a href="index.html"><img src="images/BackHome.png" alt="Back to Home Button"></a>
+  </div>
+  
+</div>
+</body>
+</html>

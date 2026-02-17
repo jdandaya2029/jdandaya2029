@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Jersey+20&display=swap');
+body { 
+    margin: 0; 
+    padding: 0; 
+    height: 100%;
+    overflow: hidden; 
+}
+
+.background {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("images/livingroom.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.hidden-object { 
+    position: absolute; 
+    width: 60px;
+    cursor: pointer; 
+}
+.next-level a {
+    display:inline-block;
+}
+.next-level img {
+    display: block;
+    width: 12%;
+    margin: 700px 90px 0px 1600px;
+    cursor: pointer;
+}
+
+#cat {
+    top: 65.1%; 
+    left: 42.1%;
+    width: 10.5%;
+}
+
+#tea {
+    top: 80%;
+    left: 84.5%;
+    width: 8%;
+}
+
+#headphones {
+    top: 45.5%;
+    left: 54.5%;
+    width: 9%;
+}
+
+#camera {
+    top: 41%;
+    left: 26%;
+    width: 6.1%;
+}
+
+#laptop {
+    top: 87%;
+    left: 22%;
+    width: 9.5%;
+}
+
+h5 {
+  color: #f7566d;
+  -webkit-text-stroke: 1px white;
+  text-shadow: 5px 5px 5px rgba(0,0,0,0.5);
+  text-decoration: none;
+  font-family: "Jersey 20", sans-serif;
+  font-size: 50px;
+}
+
+.items {
+  background: rgba(255, 119, 139, 0.6);
+  padding: 5px;
+  border-radius: 15px;
+  border: solid 1px;
+  width: 1200px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  margin-left: 170px;
+  margin: auto;
+}
+
+.items ul{
+    list-style-type: none;
+}
+
+.items li { 
+    display: inline-block; 
+}
+
+.items img{
+    width: 35%;
+
+}
+
+    </style>
+<script>
+let foundCount = 0;
+const totalItems = 5;
+
+function find(element, name) {
+    if (element.style.opacity === "0.5") {
+        return;
+    }
+
+    element.style.opacity = "0.5";
+    foundCount++;
+
+    alert("You found the " + name + "!");
+
+    if (foundCount === totalItems) {
+        alert("Great job! You found all items!");
+    }
+}
+
+function proceedToNextLevel() {
+
+    if (foundCount !== totalItems) {
+        alert("In order to proceed to the next level, find all the hidden objects first!");
+        return;
+    }
+
+    let confirmNext = confirm("Are you ready to proceed to the next level?");
+    
+    if (confirmNext) {
+        window.location.href = "KitchenScene.html"; 
+    }
+}
+</script>
+</head>
+<body>
+    <div class="background">
+        <img id="cat" src="images/cat.png" alt="cat" class="hidden-object" onclick="find(this, 'cat')">
+        <img id="tea" src="images/matcha.png" alt="matcha" class="hidden-object" onclick="find(this, 'tea')">
+        <img id="headphones" src="images/headphones.png" alt="headphones" class="hidden-object" onclick="find(this, 'headphones')">
+        <img id="camera" src="images/camera.png" alt="camera" class="hidden-object" onclick="find(this, 'camera')">
+        <img id="laptop" src="images/laptop.png" alt="laptop" class="hidden-object" onclick="find(this, 'laptop')">
+    
+        <div class="items justify-content-center">
+            <h5 class="text-center">Find these:</h5>
+            <ul class="d-flex justify-content-center p-0 m-0">
+                <li class="mx-2"><img src="images/cat.png" alt="cat"></li>
+                <li class="mx-2"><img src="images/matcha.png" alt="matcha"></li>
+                <li class="mx-2"><img src="images/headphones.png" alt="headphones"></li>
+                <li class="mx-2"><img src="images/camera.png" alt="camera"></li>
+                <li class="mx-2"><img src="images/laptop.png" alt="laptop"></li>
+            </ul>
+        </div>
+
+         <div class="next-level">
+            <img src="images/nextlevel.png" alt="Proceed to the Next Level" onclick="proceedToNextLevel()">
+        </div>
+
+    </div>
+</body>
+</html>

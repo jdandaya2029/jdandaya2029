@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Jersey+20&display=swap');
+
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; 
+}
+
+.background {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("https://i.ibb.co/nq0F4Jrw/image.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+a {
+  margin-top: 20px;
+  color: #f7566d;
+  -webkit-text-stroke: 2px white;
+  text-shadow: 5px 5px 5px rgba(0,0,0,0.5);
+  text-decoration: none;
+  font-family: "Jersey 20", sans-serif;
+  font-size: 54px;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+a:hover {
+  color: #f7566d;
+  transform: scale(1.09);
+  z-index: 2;
+  position: relative;
+}
+
+.logo img{
+  margin-top: 110px;
+  width: 65%;
+}
+
+.play-button a {
+  display: inline-block;
+}
+
+.play-button img {
+  display: block;
+  width: 12%;
+  margin: 0 auto;
+  cursor: pointer;
+}
+
+.How-to-play a:hover{
+ color: #f7566d;
+  transform: scale(1.09);
+  z-index: 2;
+  position: relative;
+}
+    </style>
+</head>
+<body>
+    <div class="background">
+  
+  <div class="top-menu d-flex justify-content-center gap-5">
+    <a href="LevelsPage.html">Levels</a>
+    <a href="AboutTheDevelopersPage2.html">About The Developers</a>
+    <a href="ReferencesPage.html">References</a>
+  </div>
+  
+  <div class="logo d-flex justify-content-center">
+    <img src="images/LostandFound.png" alt="Lost and Found">
+  </div>
+  
+  <div class="play-button d-flex justify-content-center">
+    <a href="LivingRoomScene.html"><img src="images/PlayButton.png" alt="Play Button"></a>
+  </div>
+  
+  <div class="How-to-play text-center mt-2">
+    <a href="HowToPlayPage.html">How To Play</a>
+  </div>
+  
+</div>
+
+</body>
+</html>

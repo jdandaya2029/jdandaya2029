@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About The Developers</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Jersey+20&display=swap');
+
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.background {
+  width: 100vw;
+  height: 100vh;
+  background-image: url("https://i.ibb.co/nq0F4Jrw/image.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+a {
+  margin-top: 20px;
+  color: #f7566d;
+  -webkit-text-stroke: 2px white;
+  text-shadow: 5px 5px 5px rgba(0,0,0,0.5);
+  text-decoration: none;
+  font-family: "Jersey 20", sans-serif;
+  font-size: 50px;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+a:hover {
+  color: #f7566d;
+  transform: scale(1.09);
+  z-index: 2;
+  position: relative;
+}
+
+.card-parent {
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px; 
+  margin: 70px 0px 0px 30px;
+}
+
+h3 {
+	margin: 10px 0;
+}
+
+h6 {
+	margin: 5px 0;
+	text-transform: uppercase;
+}
+
+.card-container {
+  font-family: "Jersey 20", sans-serif;
+	background: rgba(255, 119, 139, 0.6);
+	border-radius: 10px;
+	box-shadow: 0px 10px 20px -10px rgba(0,0,0,0.75);
+	color: white;
+	padding-top: 15px;
+	width: 480px;
+	max-width: 100%;
+	text-align: center;
+}
+
+.card-container h3 {
+  font-size: 35px;
+}
+
+.card-container h6 {
+  font-size: 30px;
+}
+
+.jana {
+	width: 69%;
+}
+
+.azelle {
+	width: 38%;
+}
+
+.aj {
+	width: 72%;
+}
+
+.card-container .round {
+	border: 2px solid white;
+	border-radius: 50%;
+	padding: 6px;
+}
+
+.contributions {
+	background: rgba(209, 59, 83, 0.6);
+	text-align: left;
+	padding: 15px;
+	margin-top: 10px;
+    border-radius: 10px;
+}
+
+.contributions h6 {
+  font-size: 28px;
+}
+
+.contributions ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+}
+
+.contributions ul li {
+	border: 1px solid #ab112a;
+	border-radius: 2px;
+	display: inline-block;
+	font-size: 25px;
+	margin: 0 7px 7px 0;
+	padding: 7px;
+}
+
+.back-home a{
+  display: inline-block;
+}
+
+.back-home img{
+  display: block;
+  width: 10%;
+  margin: 30px 0px 0px 150px;
+  cursor: pointer;
+}
+    </style>
+</head>
+<body>
+    <div class="background">
+  
+  <div class="top-menu d-flex justify-content-center gap-5">
+    <a href="LevelsPage.html">Levels</a>
+    <a href="AboutTheDevelopersPage2.html">About The Developers</a>
+    <a href="ReferencesPage.html">References</a>
+  </div>
+  <div>
+    <div class="card-parent justify-content-center">
+   <div class="card-container mx-5">
+	<img class="jana round" src="images/Venice.jpg" alt="Jana">
+	<h3>Jana Venice <br> Andaya</h3>
+	<h4>9 - Arayat</h4>
+	<div class="contributions">
+		<h5>Contributions</h5>
+		<ul>
+			<li>Homepage</li>
+			<li>How To Play</li>
+			<li>Levels Page</li>
+			<li>About The Developers</li>
+			<li>Settings</li>
+		</ul>
+	</div>
+</div>
+   
+   <div class="card-container mx-5">
+	<img class="azelle round" src="images/Azelle.jpg" alt="Azelle">
+	<h3>Azelle <br> Delos Reyes</h3>
+	<h4>9 - Arayat</h4>
+	<div class="contributions mt-4">
+		<h5>Contributions</h5>
+		<ul>
+			<li>Level 1</li>
+			<li>Level 2</li>
+			<li>Level 3</li>
+			<li>Level 4</li>
+			<li>Level 5</li>
+		</ul>
+	</div>
+</div>
+   
+   <div class="card-container mx-5">
+	<img class="aj round" src="images/AJ.jpg" alt="AJ">
+	<h3>Angelea <br> Jaimaree Mendoza</h3>
+	<h4>9 - Arayat</h4>
+	<div class="contributions mt-2">
+		<h5>Contributions</h5>
+		<ul class="mt-4">
+			<li>About The Developers</li>
+			<li>Settings</li>
+            <li>Graphic Designer</li>
+		</ul>
+	</div>
+</div>
+ </div>
+  
+  
+  <div class="back-home">
+    <a href="index.html"><img src="images/BackHome.png" alt="Back to Home Button"></a>
+  </div>
+</div>
+</div>
+</body>
+</html>
